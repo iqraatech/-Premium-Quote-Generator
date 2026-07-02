@@ -33,22 +33,14 @@ A beautifully designed Flutter application for discovering, searching, bookmarki
 
 ## 📸 Screenshots
 
-### Home
+<h2 align="center">📱 Application Preview</h2>
 
-![main.jpeg](screenshots/main.jpeg)
-
-### Categories
-
-![favourites.jpeg](screenshots/favourites.jpeg)
-
-### Splash
-
-![splash.jpeg](screenshots/splash.jpeg)
-
-### Settings
-
-![settings.jpeg](screenshots/settings.jpeg)
-
+<p align="center">
+  <img src="screenshots/splash.jpeg" width="180"/>
+  <img src="screenshots/main.jpeg" width="180"/>
+  <img src="screenshots/favourites.jpeg" width="180"/>
+  <img src="screenshots/settings.jpeg" width="180"/>
+</p>
 ---
 
 ## 🚀 Getting Started
